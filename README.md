@@ -14,3 +14,7 @@ Zdrojový kód je v súkromnom repozitári.
 Appka sama zistí, keď vyjde nová verzia, a ponúkne jej stiahnutie. Novú verziu stačí nainštalovať cez starú.
 
 Aktuálna verzia je uvedená v súbore `latest.json`.
+
+## Inštalácia cez QR kód
+
+![QR kód na stiahnutie appky](qr-instalacia.png)
