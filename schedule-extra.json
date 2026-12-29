@@ -1,0 +1,345 @@
+{
+ "source": "Harmonogram vývozu komunálneho a separovaného odpadu v roku 2027, obec Pohranice (obrázok na pohranice.sk)",
+ "pickups": [
+  {
+   "date": "2027-01-04",
+   "wastes": [
+    "Komunálny odpad",
+    "Plasty"
+   ]
+  },
+  {
+   "date": "2027-01-12",
+   "wastes": [
+    "Bio odpad"
+   ]
+  },
+  {
+   "date": "2027-01-18",
+   "wastes": [
+    "Papier"
+   ]
+  },
+  {
+   "date": "2027-01-28",
+   "wastes": [
+    "Plasty"
+   ]
+  },
+  {
+   "date": "2027-02-01",
+   "wastes": [
+    "Komunálny odpad"
+   ]
+  },
+  {
+   "date": "2027-02-09",
+   "wastes": [
+    "Bio odpad"
+   ]
+  },
+  {
+   "date": "2027-02-18",
+   "wastes": [
+    "Papier"
+   ]
+  },
+  {
+   "date": "2027-03-01",
+   "wastes": [
+    "Komunálny odpad",
+    "Plasty"
+   ]
+  },
+  {
+   "date": "2027-03-09",
+   "wastes": [
+    "Bio odpad"
+   ]
+  },
+  {
+   "date": "2027-03-23",
+   "wastes": [
+    "Bio odpad"
+   ]
+  },
+  {
+   "date": "2027-03-25",
+   "wastes": [
+    "Komunálny odpad"
+   ]
+  },
+  {
+   "date": "2027-03-31",
+   "wastes": [
+    "Papier"
+   ]
+  },
+  {
+   "date": "2027-04-06",
+   "wastes": [
+    "Plasty"
+   ]
+  },
+  {
+   "date": "2027-04-10",
+   "wastes": [
+    "Veľkoobjemový odpad"
+   ]
+  },
+  {
+   "date": "2027-04-13",
+   "wastes": [
+    "Bio odpad"
+   ]
+  },
+  {
+   "date": "2027-04-26",
+   "wastes": [
+    "Komunálny odpad"
+   ]
+  },
+  {
+   "date": "2027-04-27",
+   "wastes": [
+    "Bio odpad"
+   ]
+  },
+  {
+   "date": "2027-05-07",
+   "wastes": [
+    "Plasty"
+   ]
+  },
+  {
+   "date": "2027-05-08",
+   "wastes": [
+    "Elektroodpad + NO"
+   ]
+  },
+  {
+   "date": "2027-05-10",
+   "wastes": [
+    "Papier"
+   ]
+  },
+  {
+   "date": "2027-05-11",
+   "wastes": [
+    "Bio odpad"
+   ]
+  },
+  {
+   "date": "2027-05-24",
+   "wastes": [
+    "Komunálny odpad"
+   ]
+  },
+  {
+   "date": "2027-05-25",
+   "wastes": [
+    "Bio odpad"
+   ]
+  },
+  {
+   "date": "2027-06-07",
+   "wastes": [
+    "Plasty"
+   ]
+  },
+  {
+   "date": "2027-06-15",
+   "wastes": [
+    "Papier",
+    "Bio odpad"
+   ]
+  },
+  {
+   "date": "2027-06-21",
+   "wastes": [
+    "Komunálny odpad"
+   ]
+  },
+  {
+   "date": "2027-06-29",
+   "wastes": [
+    "Bio odpad"
+   ]
+  },
+  {
+   "date": "2027-07-07",
+   "wastes": [
+    "Plasty"
+   ]
+  },
+  {
+   "date": "2027-07-13",
+   "wastes": [
+    "Bio odpad"
+   ]
+  },
+  {
+   "date": "2027-07-19",
+   "wastes": [
+    "Komunálny odpad"
+   ]
+  },
+  {
+   "date": "2027-07-21",
+   "wastes": [
+    "Papier"
+   ]
+  },
+  {
+   "date": "2027-07-27",
+   "wastes": [
+    "Bio odpad"
+   ]
+  },
+  {
+   "date": "2027-08-03",
+   "wastes": [
+    "Plasty"
+   ]
+  },
+  {
+   "date": "2027-08-10",
+   "wastes": [
+    "Bio odpad"
+   ]
+  },
+  {
+   "date": "2027-08-16",
+   "wastes": [
+    "Komunálny odpad"
+   ]
+  },
+  {
+   "date": "2027-08-31",
+   "wastes": [
+    "Bio odpad"
+   ]
+  },
+  {
+   "date": "2027-09-01",
+   "wastes": [
+    "Plasty"
+   ]
+  },
+  {
+   "date": "2027-09-02",
+   "wastes": [
+    "Papier"
+   ]
+  },
+  {
+   "date": "2027-09-13",
+   "wastes": [
+    "Komunálny odpad"
+   ]
+  },
+  {
+   "date": "2027-09-14",
+   "wastes": [
+    "Bio odpad"
+   ]
+  },
+  {
+   "date": "2027-09-28",
+   "wastes": [
+    "Bio odpad"
+   ]
+  },
+  {
+   "date": "2027-10-02",
+   "wastes": [
+    "Veľkoobjemový odpad"
+   ]
+  },
+  {
+   "date": "2027-10-04",
+   "wastes": [
+    "Plasty"
+   ]
+  },
+  {
+   "date": "2027-10-11",
+   "wastes": [
+    "Komunálny odpad"
+   ]
+  },
+  {
+   "date": "2027-10-12",
+   "wastes": [
+    "Papier",
+    "Bio odpad"
+   ]
+  },
+  {
+   "date": "2027-10-26",
+   "wastes": [
+    "Bio odpad"
+   ]
+  },
+  {
+   "date": "2027-11-04",
+   "wastes": [
+    "Plasty"
+   ]
+  },
+  {
+   "date": "2027-11-06",
+   "wastes": [
+    "Elektroodpad + NO"
+   ]
+  },
+  {
+   "date": "2027-11-08",
+   "wastes": [
+    "Komunálny odpad"
+   ]
+  },
+  {
+   "date": "2027-11-09",
+   "wastes": [
+    "Bio odpad"
+   ]
+  },
+  {
+   "date": "2027-11-19",
+   "wastes": [
+    "Papier"
+   ]
+  },
+  {
+   "date": "2027-11-23",
+   "wastes": [
+    "Bio odpad"
+   ]
+  },
+  {
+   "date": "2027-11-29",
+   "wastes": [
+    "Plasty"
+   ]
+  },
+  {
+   "date": "2027-12-06",
+   "wastes": [
+    "Komunálny odpad"
+   ]
+  },
+  {
+   "date": "2027-12-17",
+   "wastes": [
+    "Papier"
+   ]
+  },
+  {
+   "date": "2027-12-28",
+   "wastes": [
+    "Bio odpad"
+   ]
+  }
+ ]
+}
